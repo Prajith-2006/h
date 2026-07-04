@@ -1,0 +1,189 @@
+{
+  "en": {
+    "appName": "Arogya Setu District",
+    "tagline": "One district. One view. Zero stock-outs.",
+    "nav": {
+      "command": "Command Center",
+      "inventory": "Medicine Inventory",
+      "patients": "Patient Footfall",
+      "beds": "Bed Management",
+      "attendance": "Doctor Attendance",
+      "laboratory": "Laboratory",
+      "analytics": "AI Analytics",
+      "decisions": "Decision Engine",
+      "alerts": "Alerts",
+      "reports": "Reports"
+    },
+    "login": {
+      "title": "Sign In",
+      "username": "Username / Employee ID",
+      "password": "Password",
+      "facility": "Select Facility",
+      "submit": "Sign In",
+      "error": "Invalid credentials. Please try again."
+    },
+    "common": {
+      "loading": "Loading...",
+      "save": "Save",
+      "cancel": "Cancel",
+      "approve": "Approve",
+      "dismiss": "Dismiss",
+      "modify": "Modify",
+      "export": "Export PDF",
+      "acknowledge": "Acknowledge",
+      "search": "Search...",
+      "filter": "Filter",
+      "all": "All",
+      "status": "Status",
+      "facility": "Facility",
+      "date": "Date",
+      "actions": "Actions"
+    },
+    "severity": {
+      "Info": "Info",
+      "Warning": "Warning",
+      "Critical": "Critical"
+    },
+    "status": {
+      "Available": "Available",
+      "Occupied": "Occupied",
+      "Reserved": "Reserved",
+      "Operational": "Operational",
+      "Down": "Down",
+      "Maintenance": "Maintenance",
+      "Present": "Present",
+      "Absent": "Absent",
+      "OnLeave": "On Leave",
+      "Active": "Active",
+      "Acknowledged": "Acknowledged",
+      "Pending": "Pending",
+      "Approved": "Approved",
+      "Dismissed": "Dismissed"
+    },
+    "assistant": {
+      "placeholder": "Ask anything... e.g. How many ICU beds at District Hospital?",
+      "listening": "Listening...",
+      "thinking": "Thinking...",
+      "voiceOn": "Voice On",
+      "voiceOff": "Voice Off"
+    }
+  },
+  "hi": {
+    "appName": "आरोग्य सेतु जिला",
+    "tagline": "एक जिला। एक दृश्य। शून्य स्टॉक-आउट।",
+    "nav": {
+      "command": "कमांड सेंटर",
+      "inventory": "दवा भंडार",
+      "patients": "रोगी उपस्थिति",
+      "beds": "बेड प्रबंधन",
+      "attendance": "डॉक्टर उपस्थिति",
+      "laboratory": "प्रयोगशाला",
+      "analytics": "AI विश्लेषण",
+      "decisions": "निर्णय इंजन",
+      "alerts": "अलर्ट",
+      "reports": "रिपोर्ट"
+    },
+    "login": {
+      "title": "साइन इन करें",
+      "username": "उपयोगकर्ता नाम / कर्मचारी ID",
+      "password": "पासवर्ड",
+      "facility": "सुविधा चुनें",
+      "submit": "साइन इन करें",
+      "error": "अमान्य क्रेडेंशियल। कृपया पुनः प्रयास करें।"
+    },
+    "common": {
+      "loading": "लोड हो रहा है...",
+      "save": "सहेजें",
+      "cancel": "रद्द करें",
+      "approve": "स्वीकृत करें",
+      "dismiss": "खारिज करें",
+      "modify": "संशोधित करें",
+      "export": "PDF निर्यात",
+      "acknowledge": "स्वीकार करें",
+      "search": "खोजें...",
+      "filter": "फ़िल्टर",
+      "all": "सभी",
+      "status": "स्थिति",
+      "facility": "सुविधा",
+      "date": "तारीख",
+      "actions": "क्रियाएं"
+    },
+    "severity": { "Info": "सूचना", "Warning": "चेतावनी", "Critical": "गंभीर" },
+    "status": {
+      "Available": "उपलब्ध", "Occupied": "व्यस्त", "Reserved": "आरक्षित",
+      "Operational": "चालू", "Down": "बंद", "Maintenance": "रखरखाव",
+      "Present": "उपस्थित", "Absent": "अनुपस्थित", "OnLeave": "छुट्टी पर",
+      "Active": "सक्रिय", "Acknowledged": "स्वीकृत", "Pending": "लंबित",
+      "Approved": "अनुमोदित", "Dismissed": "खारिज"
+    },
+    "assistant": {
+      "placeholder": "कुछ भी पूछें... जैसे जिला अस्पताल में कितने ICU बेड खाली हैं?",
+      "listening": "सुन रहा है...", "thinking": "सोच रहा है...",
+      "voiceOn": "आवाज़ चालू", "voiceOff": "आवाज़ बंद"
+    }
+  },
+  "te": {
+    "appName": "ఆరోగ్య సేతు జిల్లా",
+    "tagline": "ఒక జిల్లా. ఒక దృష్టి. సున్నా స్టాక్-అవుట్.",
+    "nav": {
+      "command": "కమాండ్ సెంటర్", "inventory": "మందుల జాబితా",
+      "patients": "రోగుల హాజరు", "beds": "బెడ్ నిర్వహణ",
+      "attendance": "డాక్టర్ హాజరు", "laboratory": "ప్రయోగశాల",
+      "analytics": "AI విశ్లేషణ", "decisions": "నిర్ణయ ఇంజిన్",
+      "alerts": "హెచ్చరికలు", "reports": "నివేదికలు"
+    },
+    "login": { "title": "సైన్ ఇన్", "username": "వినియోగదారు పేరు", "password": "పాస్వర్డ్", "facility": "సౌకర్యం ఎంచుకోండి", "submit": "సైన్ ఇన్", "error": "చెల్లని ప్రమాణాలు." },
+    "common": { "loading": "లోడ్ అవుతోంది...", "save": "సేవ్", "cancel": "రద్దు", "approve": "ఆమోదించు", "dismiss": "తిరస్కరించు", "modify": "సవరించు", "export": "PDF ఎగుమతి", "acknowledge": "గుర్తించు", "search": "వెతకండి...", "filter": "ఫిల్టర్", "all": "అన్నీ", "status": "స్థితి", "facility": "సౌకర్యం", "date": "తేదీ", "actions": "చర్యలు" },
+    "severity": { "Info": "సమాచారం", "Warning": "హెచ్చరిక", "Critical": "క్లిష్టమైన" },
+    "status": { "Available": "అందుబాటులో", "Occupied": "ఆక్రమించబడింది", "Reserved": "రిజర్వ్ చేయబడింది", "Operational": "పనిచేస్తోంది", "Down": "నిలిపివేయబడింది", "Maintenance": "నిర్వహణ", "Present": "హాజరు", "Absent": "గైర్హాజరు", "OnLeave": "సెలవులో", "Active": "సక్రియ", "Acknowledged": "గుర్తించబడింది", "Pending": "పెండింగ్", "Approved": "ఆమోదించబడింది", "Dismissed": "తిరస్కరించబడింది" },
+    "assistant": { "placeholder": "ఏదైనా అడగండి...", "listening": "వింటోంది...", "thinking": "ఆలోచిస్తోంది...", "voiceOn": "వాయిస్ ఆన్", "voiceOff": "వాయిస్ ఆఫ్" }
+  },
+  "ta": {
+    "appName": "ஆரோக்கிய சேது மாவட்டம்",
+    "tagline": "ஒரு மாவட்டம். ஒரு பார்வை. பூஜ்ய பங்கு-வெளியேற்றம்.",
+    "nav": {
+      "command": "கட்டளை மையம்", "inventory": "மருந்து சரக்கு",
+      "patients": "நோயாளி வருகை", "beds": "படுக்கை மேலாண்மை",
+      "attendance": "மருத்துவர் வருகை", "laboratory": "ஆய்வகம்",
+      "analytics": "AI பகுப்பாய்வு", "decisions": "முடிவு எந்திரம்",
+      "alerts": "எச்சரிக்கைகள்", "reports": "அறிக்கைகள்"
+    },
+    "login": { "title": "உள்நுழைக", "username": "பயனர்பெயர்", "password": "கடவுச்சொல்", "facility": "வசதியை தேர்ந்தெடுக்கவும்", "submit": "உள்நுழைக", "error": "தவறான நற்சான்றிதழ்கள்." },
+    "common": { "loading": "ஏற்றுகிறது...", "save": "சேமி", "cancel": "ரத்துசெய்", "approve": "ஒப்புக்கொள்", "dismiss": "நிராகரி", "modify": "மாற்றியமை", "export": "PDF ஏற்றுமதி", "acknowledge": "அங்கீகரி", "search": "தேடு...", "filter": "வடிகட்டு", "all": "அனைத்தும்", "status": "நிலை", "facility": "வசதி", "date": "தேதி", "actions": "செயல்கள்" },
+    "severity": { "Info": "தகவல்", "Warning": "எச்சரிக்கை", "Critical": "முக்கியமான" },
+    "status": { "Available": "கிடைக்கிறது", "Occupied": "ஆக்கிரமிக்கப்பட்டது", "Reserved": "ஒதுக்கப்பட்டது", "Operational": "செயல்பாட்டில்", "Down": "செயலிழந்தது", "Maintenance": "பராமரிப்பு", "Present": "வருகை", "Absent": "வராமல்", "OnLeave": "விடுப்பில்", "Active": "செயலில்", "Acknowledged": "அங்கீகரிக்கப்பட்டது", "Pending": "நிலுவையில்", "Approved": "அங்கீகரிக்கப்பட்டது", "Dismissed": "நிராகரிக்கப்பட்டது" },
+    "assistant": { "placeholder": "எதையும் கேளுங்கள்...", "listening": "கேட்கிறது...", "thinking": "யோசிக்கிறது...", "voiceOn": "குரல் ஆன்", "voiceOff": "குரல் ஆஃப்" }
+  },
+  "kn": {
+    "appName": "ಆರೋಗ್ಯ ಸೇತು ಜಿಲ್ಲೆ",
+    "tagline": "ಒಂದು ಜಿಲ್ಲೆ. ಒಂದು ನೋಟ. ಶೂನ್ಯ ಸ್ಟಾಕ್-ಔಟ್.",
+    "nav": {
+      "command": "ಕಮಾಂಡ್ ಸೆಂಟರ್", "inventory": "ಔಷಧ ದಾಸ್ತಾನು",
+      "patients": "ರೋಗಿ ಹಾಜರಾತಿ", "beds": "ಹಾಸಿಗೆ ನಿರ್ವಹಣೆ",
+      "attendance": "ವೈದ್ಯರ ಹಾಜರಾತಿ", "laboratory": "ಪ್ರಯೋಗಾಲಯ",
+      "analytics": "AI ವಿಶ್ಲೇಷಣೆ", "decisions": "ನಿರ್ಧಾರ ಎಂಜಿನ್",
+      "alerts": "ಎಚ್ಚರಿಕೆಗಳು", "reports": "ವರದಿಗಳು"
+    },
+    "login": { "title": "ಸೈನ್ ಇನ್", "username": "ಬಳಕೆದಾರ ಹೆಸರು", "password": "ಪಾಸ್ವರ್ಡ್", "facility": "ಸೌಲಭ್ಯ ಆಯ್ಕೆಮಾಡಿ", "submit": "ಸೈನ್ ಇನ್", "error": "ಅಮಾನ್ಯ ರುಜುವಾತುಗಳು." },
+    "common": { "loading": "ಲೋಡ್ ಆಗುತ್ತಿದೆ...", "save": "ಉಳಿಸಿ", "cancel": "ರದ್ದುಮಾಡಿ", "approve": "ಅನುಮೋದಿಸಿ", "dismiss": "ವಜಾಮಾಡಿ", "modify": "ಮಾರ್ಪಡಿಸಿ", "export": "PDF ರಫ್ತು", "acknowledge": "ಅಂಗೀಕರಿಸಿ", "search": "ಹುಡುಕಿ...", "filter": "ಫಿಲ್ಟರ್", "all": "ಎಲ್ಲಾ", "status": "ಸ್ಥಿತಿ", "facility": "ಸೌಲಭ್ಯ", "date": "ದಿನಾಂಕ", "actions": "ಕ್ರಿಯೆಗಳು" },
+    "severity": { "Info": "ಮಾಹಿತಿ", "Warning": "ಎಚ್ಚರಿಕೆ", "Critical": "ಗಂಭೀರ" },
+    "status": { "Available": "ಲಭ್ಯವಿದೆ", "Occupied": "ಆಕ್ರಮಿತ", "Reserved": "ಮೀಸಲು", "Operational": "ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತಿದೆ", "Down": "ಡೌನ್", "Maintenance": "ನಿರ್ವಹಣೆ", "Present": "ಹಾಜರಿ", "Absent": "ಗೈರುಹಾಜರು", "OnLeave": "ರಜೆಯಲ್ಲಿ", "Active": "ಸಕ್ರಿಯ", "Acknowledged": "ಅಂಗೀಕರಿಸಲಾಗಿದೆ", "Pending": "ಬಾಕಿ", "Approved": "ಅನುಮೋದಿಸಲಾಗಿದೆ", "Dismissed": "ವಜಾಮಾಡಲಾಗಿದೆ" },
+    "assistant": { "placeholder": "ಏನಾದರೂ ಕೇಳಿ...", "listening": "ಕೇಳುತ್ತಿದೆ...", "thinking": "ಯೋಚಿಸುತ್ತಿದೆ...", "voiceOn": "ಧ್ವನಿ ಆನ್", "voiceOff": "ಧ್ವನಿ ಆಫ್" }
+  },
+  "ml": {
+    "appName": "ആരോഗ്യ സേതു ജില്ല",
+    "tagline": "ഒരു ജില്ല. ഒരു കാഴ്ച. പൂജ്യം സ്റ്റോക്ക്-ഔട്ട്.",
+    "nav": {
+      "command": "കമാൻഡ് സെന്റർ", "inventory": "മരുന്ന് ഇൻവെന്ററി",
+      "patients": "രോഗി ഹാജർ", "beds": "കിടക്ക മാനേജ്മെന്റ്",
+      "attendance": "ഡോക്ടർ ഹാജർ", "laboratory": "ലബോറട്ടറി",
+      "analytics": "AI അനലിറ്റിക്സ്", "decisions": "തീരുമാന എൻജിൻ",
+      "alerts": "അലർട്ടുകൾ", "reports": "റിപ്പോർട്ടുകൾ"
+    },
+    "login": { "title": "സൈൻ ഇൻ", "username": "ഉപയോക്തൃ നാമം", "password": "പാസ്‌വേഡ്", "facility": "സൗകര്യം തിരഞ്ഞെടുക്കുക", "submit": "സൈൻ ഇൻ", "error": "അസാധുവായ ക്രെഡൻഷ്യലുകൾ." },
+    "common": { "loading": "ലോഡ് ചെയ്യുന്നു...", "save": "സംരക്ഷിക്കുക", "cancel": "റദ്ദാക്കുക", "approve": "അംഗീകരിക്കുക", "dismiss": "നിരസിക്കുക", "modify": "പരിഷ്കരിക്കുക", "export": "PDF എക്സ്പോർട്ട്", "acknowledge": "സ്ഥിരീകരിക്കുക", "search": "തിരയുക...", "filter": "ഫിൽട്ടർ", "all": "എല്ലാം", "status": "നില", "facility": "സൗകര്യം", "date": "തീയതി", "actions": "പ്രവർത്തനങ്ങൾ" },
+    "severity": { "Info": "വിവരം", "Warning": "മുന്നറിയിപ്പ്", "Critical": "ഗുരുതരം" },
+    "status": { "Available": "ലഭ്യം", "Occupied": "ഉപയോഗത്തിൽ", "Reserved": "റിസർവ്ഡ്", "Operational": "പ്രവർത്തിക്കുന്നു", "Down": "ഡൗൺ", "Maintenance": "അറ്റകുറ്റപ്പണി", "Present": "ഹാജർ", "Absent": "ഗൈർഹാജർ", "OnLeave": "അവധിയിൽ", "Active": "സജീവം", "Acknowledged": "സ്ഥിരീകരിച്ചു", "Pending": "തീർപ്പുകൽപ്പിക്കാത്തത്", "Approved": "അംഗീകരിച്ചു", "Dismissed": "നിരസിച്ചു" },
+    "assistant": { "placeholder": "എന്തും ചോദിക്കൂ...", "listening": "ശ്രദ്ധിക്കുന്നു...", "thinking": "ചിന്തിക്കുന്നു...", "voiceOn": "ശബ്ദം ഓൺ", "voiceOff": "ശബ്ദം ഓഫ്" }
+  }
+}
